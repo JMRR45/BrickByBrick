@@ -1,0 +1,43 @@
+Brick by Brick — Licencia de uso gratuito (freeware)
+Copyright (c) 2026 JMRR45. Todos los derechos reservados.
+
+1. Se permite descargar, instalar y usar Brick by Brick gratis, para uso personal, en cualquier número de dispositivos.
+
+2. No se permite, sin permiso por escrito del autor:
+   a) copiar, modificar, traducir ni crear obras derivadas de la aplicación;
+   b) descompilar, desensamblar ni aplicar ingeniería inversa, salvo en la medida en que la ley aplicable lo permita
+      expresamente pese a esta limitación;
+   c) redistribuir, vender, alquilar ni publicar la aplicación o partes de ella, en este u otro sitio;
+   d) quitar o cambiar los avisos de autoría o de licencia.
+
+3. El código fuente de Brick by Brick no es público. Este repositorio solo reparte la aplicación ya compilada.
+
+4. Los componentes de terceros que incluye la aplicación (por ejemplo, el modelo de audio laion/larger_clap_music,
+   ONNX Runtime, AndroidX Media3 y Capacitor) siguen bajo sus propias licencias, que prevalecen para esos componentes.
+
+5. La aplicación se ofrece «tal cual», sin garantía de ningún tipo. En ningún caso el autor responde de daños derivados
+   de su uso o de la imposibilidad de usarla.
+
+---
+
+Brick by Brick — Freeware licence
+Copyright (c) 2026 JMRR45. All rights reserved.
+
+1. You may download, install and use Brick by Brick free of charge, for personal use, on any number of devices.
+
+2. Without the author's written permission you may not:
+   a) copy, modify, translate or create derivative works of the application;
+   b) decompile, disassemble or reverse engineer it, except to the extent applicable law expressly permits this despite
+      this limitation;
+   c) redistribute, sell, rent or publish the application or any part of it, here or elsewhere;
+   d) remove or alter authorship or licence notices.
+
+3. The source code of Brick by Brick is not public. This repository only distributes the compiled application.
+
+4. Third-party components included in the application (for example the laion/larger_clap_music audio model,
+   ONNX Runtime, AndroidX Media3 and Capacitor) remain under their own licences, which prevail for those components.
+
+5. The application is provided "as is", without warranty of any kind. In no event shall the author be liable for any
+   damages arising from its use or inability to use it.
+
+If this English text and the Spanish text above differ, the Spanish text prevails.
