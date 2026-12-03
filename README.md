@@ -1,19 +1,22 @@
 # Brick by Brick
 
-**Tus listas, ladrillo a ladrillo.** Una app de Android que escucha la música que ya tienes en el móvil, te recomienda
+**Tus listas, ladrillo a ladrillo.** Una app para Android y Windows que escucha la música que ya tienes, te recomienda
 canciones nuevas que encajan con ella y, de paso, es un reproductor completo: listas, cola, widget y resúmenes de lo que
 escuchas.
 
-Todo se calcula en el teléfono. No hay cuentas, ni servidor propio, ni se sube tu música a ninguna parte.
+Todo se calcula en tu móvil o en tu PC. No hay cuentas, ni servidor propio, ni se sube tu música a ninguna parte.
 
 [![Última versión](https://img.shields.io/github/v/release/JMRR45/BrickByBrick?label=versi%C3%B3n)](https://github.com/JMRR45/BrickByBrick/releases/latest)
 ![Android 7+](https://img.shields.io/badge/Android-7%2B%20%C2%B7%20arm64-3ddc84)
+![Windows 10+](https://img.shields.io/badge/Windows-10%2B%20%C2%B7%20x64-0078d4)
 
 **Gratuita y de código cerrado.** Este repositorio solo reparte la app: aquí están las descargas y las actualizaciones, no el código.
 
 ---
 
 ## Instalar y actualizar
+
+### En el móvil (Android)
 
 1. Descarga el APK: **[BrickByBrick.apk](https://github.com/JMRR45/BrickByBrick/releases/latest/download/BrickByBrick.apk)**
    (o desde la [última versión](https://github.com/JMRR45/BrickByBrick/releases/latest)).
@@ -39,6 +42,23 @@ de la anterior, no encima**, y no hereda sus datos ni sus permisos. Para pasar t
 5. Cuando compruebes que está todo, desinstala la versión anterior.
 
 Las copias de seguridad de cualquier versión se pueden restaurar en las posteriores.
+
+### En el PC (Windows)
+
+1. Descarga el instalador: **[BrickByBrick-Setup.exe](https://github.com/JMRR45/BrickByBrick/releases/latest/download/BrickByBrick-Setup.exe)**
+   (o desde la [última versión](https://github.com/JMRR45/BrickByBrick/releases/latest)). Hace falta **Windows 10 o
+   superior** de 64 bits.
+2. Ábrelo. Se instala para tu usuario, sin pedir permisos de administrador, y deja un acceso en el escritorio y en el menú
+   Inicio. El instalador no está firmado, así que la primera vez Windows avisa: *Más información → Ejecutar de todas formas*.
+3. Elige las carpetas donde guardas tu música (con todas sus subcarpetas; se pueden añadir más en *Ajustes*). La primera
+   vez la app baja el modelo de audio (unos 75 MB, una sola vez) y analiza tu música mientras está abierta, también
+   minimizada o en la bandeja.
+
+**¿Ya la usas en el móvil?** Guarda allí una copia de seguridad y restáurala en el PC (en la bienvenida o en *Ajustes*): te
+traes el historial, las valoraciones, las listas y las recomendaciones. La música se analiza aparte en cada aparato.
+
+**Actualizar:** igual que en el móvil, la app lo mira sola una vez al día (o en *Ajustes → Buscar actualizaciones*). Si solo
+cambió la parte web, baja unos cientos de KB; si no, baja el instalador nuevo y lo ejecuta.
 
 ---
 
@@ -73,6 +93,15 @@ Las copias de seguridad de cualquier versión se pueden restaurar en las posteri
 - Un solo widget que se **redimensiona** y cambia de diseño según el tamaño: 1×1 (solo reproducir), 2×1–3×1, 4×1, 4×2 (con
   aleatorio, repetir y puesto en la cola) y 3×3 o mayor (portada grande).
 - Sigue el modo claro u oscuro del sistema. Si la app estaba cerrada, ▶ retoma la última cola donde la dejaste.
+
+### En el PC
+- La misma app que en el móvil: Descubrir, Tu música, el reproductor con su cola y su ecualizador, el mapa, el historial y
+  los resúmenes. El resumen compartido se guarda como imagen en Descargas.
+- **Icono en la bandeja** junto al reloj: cerrar la ventana la deja ahí con la música sonando, y su menú tiene reproducir,
+  anterior, siguiente y salir. Se puede hacer que cerrar la ventana la cierre del todo.
+- **Botones en la barra de tareas** (anterior, pausa y siguiente en la miniatura) y el avance de la canción en el icono.
+- **Mini reproductor** flotante, siempre encima, con portada, controles y estrellas para valorar lo que suena.
+- Funcionan las **teclas multimedia** del teclado y los controles de sonido de Windows.
 
 ### Historial y resúmenes
 - Apunta lo que suena en el reproductor propio: qué, cuántas veces, a qué hora y si la saltas. Lo que más escuchas pesa más
@@ -112,7 +141,8 @@ Las copias de seguridad de cualquier versión se pueden restaurar en las posteri
 | Instalar aplicaciones | Instalar las actualizaciones que la propia app descarga. |
 | Servicio en primer plano | Analizar y reproducir con la pantalla apagada. |
 
-Tu biblioteca, los vectores de sonido, el historial y tus listas se guardan **solo en el móvil**. Lo único que sale son las
+Tu biblioteca, los vectores de sonido, el historial y tus listas se guardan **solo en el móvil** (en el PC, solo en tu
+carpeta de usuario, `%APPDATA%\BrickByBrick`). La versión de Windows solo lee las carpetas que eliges. Lo único que sale son las
 consultas a las APIs públicas de arriba (nombres de artistas y canciones) y las descargas de este repositorio. No hay
 analítica ni anuncios.
 
@@ -131,4 +161,4 @@ Brick by Brick es gratuita para uso personal. Su código no es público y no se 
 - Recomendaciones y fragmentos: [API pública de Deezer](https://developers.deezer.com/api),
   [ListenBrainz](https://listenbrainz.org) y [MusicBrainz](https://musicbrainz.org).
 - Reproductor: [AndroidX Media3](https://developer.android.com/media/media3).
-- App híbrida: [Capacitor](https://capacitorjs.com).
+- App híbrida: [Capacitor](https://capacitorjs.com) en Android y [Electron](https://www.electronjs.org) en Windows.
